@@ -1,9 +1,10 @@
+# Easi amsword to html converter user's manual
 Easi-amsword to html converter is a tool to convert files made with Amstrad CPC easi-amsword wordprocessor to standard HTML.
 
 This is made with HTML5, javascript and CSS.
-# Install
+## Install
 Download all the files in a folder.
-# Use
+## Use
 1. Open eamsword2html.html
 1. Select the file you want to convert.
 1. You can see raw file with load button in left panel.
